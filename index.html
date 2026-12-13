@@ -89,6 +89,7 @@
   .gal__rail { padding-inline: var(--v-gutter); align-items: flex-start; gap: clamp(1rem, 2.5vw, 2.5rem); }
   .gal__intro { flex: none; width: clamp(18rem, 28vw, 27rem); padding-top: clamp(.5rem, 4vh, 3rem); padding-right: var(--v-6); }
   .gal__intro .v-label { display: block; margin-bottom: var(--v-5); }
+  .gal__logo { width: 112px; height: 112px; border-radius: 14px; box-shadow: var(--v-e1); margin-bottom: var(--v-5); }
   .gal__intro h1 { font-size: clamp(1.9rem, 1.1rem + 1.9vw, 2.7rem); line-height: 1.08; }
   .gal__intro p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 30ch; text-wrap: pretty; }
   .gal__price { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink); display: flex; flex-wrap: wrap; gap: .3em .6em; align-items: baseline; }
@@ -303,10 +304,10 @@
       <a href="#ceny"><small>06</small>Цены</a>
       <a href="#uslugi" data-long><small>Прайс</small>Все услуги</a>
       <a href="#sterilnost" data-long><small>07</small>Стерильность</a>
-      <a href="#master"><small>08</small>Мастер</a>
+      <a href="#master"><small>08</small>Мастера</a>
       <a href="#otzyvy"><small>09</small>Отзывы</a>
     </nav>
-    <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+    <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
   </header>
 
   <main>
@@ -324,6 +325,7 @@
           <div class="gal__rail" data-v-pan="0.02">
             <div class="gal__intro" data-v-cue="0 1 0 0">
               <span class="demo-for">Демо для студии «Маник» - пример, как может выглядеть ваш сайт</span>
+              <img class="gal__logo" src="assets/logo.jpg" alt="Логотип студии «Маник»" width="112" height="112">
               <span class="v-label"><span class="only-touch">Маник · </span>Студия маникюра</span>
               <h1 class="v-display nd nd--xl">Маникюр в Новосибирске – сначала посмотрите работы</h1>
               <p>Восемь работ ниже - маникюр, педикюр, брови и ресницы. Под каждой время и цена. Форма и длина - под вашу жизнь, а не под картинку из ленты.</p>
@@ -334,7 +336,7 @@
                 <button class="chip" type="button" data-cat="brow">Брови и ресницы</button>
               </div>
               <div class="gal__price"><b>от 1900&nbsp;₽</b><span>маникюр с гель-лаком, 90 минут</span></div>
-              <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+              <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
             </div>
 
             <figure class="work" data-work="Нюд" data-cat="man">
@@ -440,6 +442,7 @@
             <li><span><b>Гарантия 7 дней</b> на покрытие: откололось, переделаем бесплатно</span></li>
             <li><span><b>Запись на ближайшие 3 дня</b>, а не через две недели</span></li>
             <li><span><b>Время в строке</b> – это реальная длительность приёма</span></li>
+            <li><span><b>Лучшая ногтевая студия</b> по версии 2ГИС</span></li>
           </ul>
         </div>
         <figure class="services__fig" data-v-in>
@@ -458,7 +461,7 @@
             <li><h3>Японский маникюр + комбинированный</h3><span class="time">90 минут</span><span class="price v-nums">2300&nbsp;₽</span><p>Запечатывание и глянцевание ногтевой пластины пастой и пудрой. Для тонких и ломких ногтей.</p></li>
           </ul>
           <div class="cta" data-v-in>
-            <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+            <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
             <span>Напишите, что хотите сделать: назовём точную цену и свободное время на ближайшие три дня.</span>
           </div>
         </div>
@@ -540,7 +543,7 @@
           </div>
         </div>
         <div class="cta" data-v-in>
-          <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+          <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
           <span>Цены - как в онлайн-записи. Свободное время на ближайшие дни подскажем при записи.</span>
         </div>
       </div>
@@ -557,37 +560,38 @@
           <h2 class="v-display nd nd--lg">Пакет вскрываем при вас</h2>
           <ul class="facts">
             <li><b>Крафт-пакеты</b><span>Инструменты для каждого приёма запечатаны, пакет вскрывается на ваших глазах</span></li>
-            <li><b>Автоклав</b><span>Металлический инструмент после каждого клиента проходит автоклав, не просто ультрафиолет</span></li>
+            <li><b>Трёхэтапная стерилизация</b><span>Строгий трёхэтапный протокол обработки инструментов после каждого клиента</span></li>
             <li><b>Одноразовые пилки и бафы</b><span>Новые на каждый маникюр. Можете забрать с собой</span></li>
             <li><b>Снятие аппаратом</b><span>Без ацетона и размачивания, ногтевая пластина не истончается</span></li>
           </ul>
           <div class="cta">
-            <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+            <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
             <span>Хотите увидеть, как вскрывается пакет, до записи: приходите посмотреть студию в рабочие часы.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4 · МАСТЕР -->
-    <section class="v-section" data-v-act="flow" data-v-drift="#f6f2ec" id="master" aria-label="Мастер">
+    <!-- 4 · МАСТЕРА -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f6f2ec" id="master" aria-label="Мастера">
       <div class="v-wrap master">
         <div class="master__copy" data-v-in data-v-stagger="70">
-          <span class="v-label">08 · Мастер</span>
-          <h2 class="v-display nd nd--lg">Сначала спрашиваю, как вы носите руки</h2>
+          <span class="v-label">08 · Мастера</span>
+          <h2 class="v-display nd nd--lg">Восемь мастеров - каждый со своей специализацией</h2>
           <div class="lines">
-            <p>Клавиатура, тесто, ребёнок или спорт – от этого зависят форма и длина, а не от картинки из ленты.</p>
-            <p>Не предлагаю дизайн, если вы пришли за нюдом. Захотите – покажу варианты на своих ногтях.</p>
-            <p>Если за неделю что-то откололось, переделаю в тот же приём. Это в условиях записи, а не одолжение.</p>
+            <p><b>Катерина</b> - старший мастер, рейтинг 5,0 (35 оценок).</p>
+            <p><b>Алена</b> - мастер-бровист, Дарья - визажист-бровист.</p>
+            <p><b>Елизавета, Анжелика, Екатерина К, Екатерина Р, Наталья</b> - мастера маникюра и педикюра, рейтинг каждой 5,0.</p>
+            <p>Записывайтесь к конкретному мастеру: на странице записи видны свободное время и работы каждого.</p>
           </div>
         </div>
         <figure class="master__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.5">
           <img src="assets/master.webp" alt="Мастер за работой, руки клиента на столе" width="900" height="1200" loading="lazy">
           <div class="v-scrim v-scrim--light v-scrim--band" aria-hidden="true"></div>
           <figcaption>
-            <b>{{мастер}}</b>
-            <span>мастер маникюра и педикюра, «Маник»</span>
-            <span class="fact">Стаж {{стаж}} · {{сертификат}}</span>
+            <b>Команда «Маник»</b>
+            <span>8 мастеров двух специализаций</span>
+            <span class="fact">Рейтинг каждого мастера - 5,0</span>
           </figcaption>
         </figure>
       </div>
@@ -637,7 +641,7 @@
               <h2 class="v-display nd nd--xl">Запись на ближайшие три дня</h2>
               <p>Напишите или позвоните: назовём цену, предложим свободное время и ответим на вопросы про покрытие.</p>
               <div class="close__btns">
-                <a class="v-btn" href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Записаться</a>
+                <a class="v-btn" href="https://dikidi.net/752291" target="_blank" rel="noopener">Записаться</a>
                 <a class="v-btn v-btn--ghost" href="tel:+79639472650">Позвонить</a>
               </div>
             </div>
@@ -645,7 +649,9 @@
               <a class="close__tel" href="tel:+79639472650">+7 (963) 947-26-50</a>
               <span><b>ул. Кошурникова, 33, этаж 5</b>, Новосибирск</span>
               <span>Ежедневно 9:00–21:00, по записи</span>
-              <span>Отвечаем в мессенджере в рабочие часы</span>
+              <a href="https://t.me/maniknsk54" target="_blank" rel="noopener">Telegram: @maniknsk54</a>
+              <a href="https://vk.ru/maniknsk_54" target="_blank" rel="noopener">ВКонтакте: vk.ru/maniknsk_54</a>
+              <span>Отвечаем в мессенджерах в рабочие часы</span>
               <a href="https://yandex.ru/maps/org/manik/33006955874/" target="_blank" rel="noopener">Как добраться: студия на Яндекс.Картах</a>
             </div>
           </div>
@@ -689,7 +695,7 @@
   "priceRange": "от 1700 ₽",
   "address": { "@type": "PostalAddress", "streetAddress": "ул. Кошурникова, 33, этаж 5", "addressLocality": "Новосибирск", "addressCountry": "RU" },
   "openingHours": "Mo-Su 09:00-21:00",
-  "sameAs": ["https://yandex.ru/maps/org/manik/33006955874/"]
+  "sameAs": ["https://yandex.ru/maps/org/manik/33006955874/", "https://dikidi.net/752291", "https://t.me/maniknsk54", "https://vk.ru/maniknsk_54"]
 }
 </script>
 
